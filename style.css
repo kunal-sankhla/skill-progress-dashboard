@@ -1,0 +1,32 @@
+body {
+  font-family: Arial;
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+input {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.skill-card {
+  margin-top: 15px;
+}
+
+.progress-bar {
+  height: 20px;
+  background: lightgray;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: green;
+  border-radius: 5px;
+}

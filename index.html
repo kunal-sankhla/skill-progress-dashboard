@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Skill Progress Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Skill Progress Dashboard</h1>
+
+  <div class="input-section">
+    <input type="text" id="skillInput" placeholder="Enter skill name">
+    <input type="number" id="progressInput" placeholder="Progress %" min="0" max="100">
+    <button onclick="addSkill()">Add Skill</button>
+  </div>
+
+  <h3 id="averageText">Overall Progress: 0%</h3>
+
+  <div id="skillList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
